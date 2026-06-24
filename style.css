@@ -1,0 +1,22 @@
+body { background-color: #f4f7fb; color: #102040; font-family: Arial, sans-serif; text-align: center; margin: 0; }
+.header { background-color: #3157c9; color: white; padding: 25px; }
+.header h1 { font-size: 36px; }
+.header a { color: white; margin: 10px; text-decoration: none; }
+.section { background-color: white; padding: 30px; margin: 15px; border: 1px solid #d9e2f3; border-radius: 12px; }
+.hero img { width: 150px; border-radius: 50%; }
+.hero h2 { font-size: 30px; color: #102040; }
+.hero h3 { color: #3157c9; }
+
+/* تنسيق المهارات الصحيح */
+.skill-box { text-align: left; max-width: 500px; margin: 15px auto; }
+.skill-name { font-weight: bold; display: inline-block; margin-bottom: 5px; color: #102040; }
+.progress-bar { background-color: #e9ecef; border-radius: 8px; height: 15px; width: 100%; overflow: hidden; }
+.progress { background-color: #e07a5f; height: 100%; border-radius: 8px; }
+.html-progress { width: 90%; }
+.css-progress { width: 75%; }
+.git-progress { width: 60%; }
+
+/* تنسيق المشاريع */
+.project-card { background-color: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 15px; margin: 15px auto; max-width: 500px; text-align: left; }
+.project-card h3 { color: #3157c9; margin-top: 0; }
+.project-card a { color: #e07a5f; text-decoration: none; font-weight: bold; }
